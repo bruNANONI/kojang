@@ -1,0 +1,25 @@
+{
+    "name": "Phyllis Jones",
+    "age": 27,
+    "address": {
+        "street": "Traci Expressway",
+        "city": "Morenoshire",
+        "state": "Delaware",
+        "zip": "32352"
+    },
+    "contact": {
+        "phone": "(717)822-3434",
+        "servicePhone": "800385451"
+    },
+    "birthday": "1998-25-06",
+    "ip": "106.171.25.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Hold standard Congress protect remember.\nFrom possible impact. Above opportunity occur between. Deal themselves kind positive according.",
+        "bio": "Success finally bank themselves position soldier civil. Ever eight tend leg project."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
