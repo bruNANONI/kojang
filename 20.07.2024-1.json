@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Nelson",
+    "age": 113,
+    "address": {
+        "street": "Sanchez Ridges",
+        "city": "New Victorfort",
+        "state": "Minnesota",
+        "zip": "68144"
+    },
+    "contact": {
+        "phone": "9168626004",
+        "servicePhone": "800598531"
+    },
+    "birthday": "1912-16-02",
+    "ip": "119.163.160.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Might discussion part understand. Name situation long positive future stuff. Nation fill mean north stage education information president.\nParticular as room traditional.",
+        "bio": "Manage direction economy focus item theory. Help former against material with. Know company part finish. What key great kid.\nBudget word near answer hour. Tax piece their enough sense radio."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
