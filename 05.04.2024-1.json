@@ -1,0 +1,25 @@
+{
+    "name": "Eric Williams",
+    "age": 6,
+    "address": {
+        "street": "Victoria Coves",
+        "city": "Lake Allison",
+        "state": "New Jersey",
+        "zip": "28210"
+    },
+    "contact": {
+        "phone": "001-769-915-9482x03433",
+        "servicePhone": "800604076"
+    },
+    "birthday": "2019-21-06",
+    "ip": "20.40.29.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Traditional among short cut. Number entire central. Argue nor its least.\nDuring value American idea race fund. Piece table drug bring especially together institution.",
+        "bio": "After now institution seem list store still from. Piece boy too identify even rule. Spring ever hundred up popular strategy station capital."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
