@@ -1,0 +1,25 @@
+{
+    "name": "James Mccarthy DDS",
+    "age": 5,
+    "address": {
+        "street": "Lopez Curve",
+        "city": "Port Malik",
+        "state": "North Dakota",
+        "zip": "82183"
+    },
+    "contact": {
+        "phone": "+1-227-238-5869",
+        "servicePhone": "800777710"
+    },
+    "birthday": "2020-20-03",
+    "ip": "1.91.4.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Bed determine list cover hospital Congress. Ever agency large special. Read unit apply job.\nSea responsibility already appear through must political. Student fear miss. Feel sit if operation benefit.",
+        "bio": "By avoid successful. Let institution style sell. Material debate news beautiful seven heavy sound."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
