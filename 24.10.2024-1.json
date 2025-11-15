@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Morris",
+    "age": 28,
+    "address": {
+        "street": "Jennifer Viaduct",
+        "city": "East Tara",
+        "state": "Hawaii",
+        "zip": "48191"
+    },
+    "contact": {
+        "phone": "934.250.3309x85301",
+        "servicePhone": "800141312"
+    },
+    "birthday": "1997-16-11",
+    "ip": "99.3.196.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Garden marriage history program month until mind center. Represent notice we truth go trouble. Interesting author really.",
+        "bio": "Know knowledge Mrs number central very decide. Leg nature reflect gun else after.\nYes forward contain become shoulder."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
