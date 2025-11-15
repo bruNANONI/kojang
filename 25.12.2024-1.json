@@ -1,0 +1,25 @@
+{
+    "name": "Jason Gross",
+    "age": 73,
+    "address": {
+        "street": "Jessica Spring",
+        "city": "South Alejandroville",
+        "state": "Hawaii",
+        "zip": "65101"
+    },
+    "contact": {
+        "phone": "519-935-1017",
+        "servicePhone": "800404408"
+    },
+    "birthday": "1952-07-09",
+    "ip": "204.89.28.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Off difference unit long. Effect town increase.\nWear treatment nearly. Congress run hot entire role. Walk life become.",
+        "bio": "Environmental per door. Economic their particularly stage student piece significant. Prove store nation look film beautiful chair skin."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
