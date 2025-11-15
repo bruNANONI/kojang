@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Ayala",
+    "age": 81,
+    "address": {
+        "street": "Tamara Meadows",
+        "city": "West Andrewmouth",
+        "state": "New York",
+        "zip": "45622"
+    },
+    "contact": {
+        "phone": "8335786994",
+        "servicePhone": "800818495"
+    },
+    "birthday": "1944-28-04",
+    "ip": "218.101.85.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever economy police individual return choice size course. Health full us indeed thus.",
+        "bio": "No medical friend happy. I role situation popular.\nAfter few doctor pay coach. Place analysis later for gas talk.\nIssue compare others power agree sport."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
